@@ -87,8 +87,8 @@ Pandemie odhalila několik **strukturálních slabin** KZ:
 
 - **nález Pl. ÚS 8/20** ze dne 22. dubna 2020 — Ústavní soud odmítl návrh skupiny senátorů na zrušení usnesení vlády č. 194 o vyhlášení nouzového stavu jako návrh nepřípustný; podstatné je odůvodnění, v němž ÚS dovodil **politický charakter** rozhodnutí o vyhlášení nouzového stavu a omezenou přezkumnou pravomoc Ústavního soudu vůči takovému aktu. Současně ÚS vyjasnil, že **krizová opatření vlády** mají povahu „aktů orgánu veřejné moci" se silným normativním obsahem a podléhají abstraktní kontrole ÚS.
 - **nález Pl. ÚS 106/20** ze dne 9. února 2021 — k přezkumu jednotlivých krizových opatření vlády; ÚS zrušil krizové opatření omezující maloobchod jako neproporcionální.
-- **Pl.ÚS 20/05** — k povaze opatření obecné povahy (předcházelo COVID-judikatuře, ale relevantní pro odlišení od krizových opatření).
-- **NSS** — bohatá judikatura k mimořádným opatřením MZdr (rozsudky NSS 6 As 114/2021, 8 Ao 1/2021 a další); přiměřeně relevantní pro výklad krizových opatření.
+- **nález Pl. ÚS 14/07** ze dne 19. listopadu 2008 — k materiálnímu pojetí opatření obecné povahy (předcházelo COVID-judikatuře, ale relevantní pro odlišení od krizových opatření).
+- **NSS** — bohatá judikatura k mimořádným opatřením MZdr (rozsudky NSS 6 As 114/2020, 8 Ao 1/2021 a další); přiměřeně relevantní pro výklad krizových opatření.
 - **Náhrada škody (§ 36 KZ)** — Nejvyšší soud (rozsudky sp. zn. 25 Cdo a 30 Cdo z let 2022–2024) vyložil rozsah a podmínky náhrady škody za krizová opatření; restriktivní výklad „příčinné souvislosti" mezi krizovým opatřením a vzniklou škodou; problematika ušlého zisku.
 
 ## 9. Novely

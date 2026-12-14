@@ -2208,7 +2208,7 @@ Fyzická osoba může plnění povinností odmítnout, pokud:
 
 Klauzule č. 2 je významná — fyzická osoba není povinna **plnit nezákonný příkaz**. To zahrnuje i krizová opatření vydaná **mimo katalog § 6** nebo **nad rámec § 7**, opatření porušující ústavní limity (§ 5), opatření vydaná **nepříslušným orgánem** nebo opatření, která by porušila konkrétní zákonné omezení.
 
-> **Praktický dopad:** Klauzule odst. 4 byla v doktríně i v judikatuře k pandemii (NSS, ÚS) opakovaně řešena ve vztahu k případům jednotlivců, kteří odmítli plnit krizová opatření z důvodu jejich tvrzené nezákonnosti. NSS rozsudkem č. j. 6 As 88/2021 a navazujícími judikáty stanovil, že **subjektivní odmítnutí splnit opatření vyžaduje přesvědčivé odůvodnění** — pouhé tvrzení o nezákonnosti opatření zpravidla nestačí, pokud opatření nebylo formálně zrušeno.
+> **Praktický dopad:** Klauzule odst. 4 byla v doktríně i v judikatuře k pandemii (NSS, ÚS) opakovaně řešena ve vztahu k případům jednotlivců, kteří odmítli plnit krizová opatření z důvodu jejich tvrzené nezákonnosti. Lze dovodit, že **subjektivní odmítnutí splnit opatření vyžaduje přesvědčivé odůvodnění** — pouhé tvrzení o nezákonnosti opatření zpravidla nestačí, pokud opatření nebylo formálně zrušeno.
 
 #### Pracovní příkaz (odst. 5) — formální náležitosti
 
@@ -2237,17 +2237,16 @@ Pojistka pro osoby zdravotně nezpůsobilé: **lékařský posudek** vystaví po
 - *Komentované ustanovení:* § 31 odst. 3 (povinnosti FO za krizového stavu), odst. 4 (klauzule odmítnutí — ohrožení života/zdraví nebo rozpor se zákonem), odst. 5 (náležitosti pracovního příkazu — vydává hejtman), odst. 7 (zdravotní nezpůsobilost — lékařský posudek).
 - *Související ustanovení téhož zákona:* § 6 odst. 1 písm. c) (nařízení pracovní povinnosti), § 32 (výjimky), § 34 (přestupky), § 35 (náhrada), § 38 (vyloučení SŘ).
 - *Související předpisy:* čl. 9 odst. 2 Listiny (výjimka ze zákazu nucených prací); § 203 zák. č. 262/2006 Sb.
-- *Judikatura:* NSS 6 As 88/2021 — subjektivní odmítnutí splnit opatření vyžaduje přesvědčivé odůvodnění; pouhé tvrzení o nezákonnosti zpravidla nestačí, nebylo-li opatření formálně zrušeno.
 
 **4. Subsumpce.** § 31 odst. 4 dovoluje odmítnout plnění, pokud (i) by ohrozilo život/zdraví, nebo (ii) je povinnost v rozporu se zákonem. Srdeční choroba zakládá důvod (i), je-li doložena lékařským posudkem dle odst. 7. Tvrzená nezákonnost příkazu (nepříslušnost vydavatele) je důvodem (ii) jen tehdy, je-li skutečná — pracovní příkaz vydává hejtman (odst. 5); vydal-li jej nepříslušný úředník bez pověření, je vadný.
 
-**5. Řešení.** Osoba doloží zdravotní nezpůsobilost lékařským posudkem (odst. 7), který vystaví určený poskytovatel přednostně a na náklady orgánu — pak plnění oprávněně odmítne. Námitka nezákonnosti (nepříslušnost) obstojí jen při skutečné vadě příslušnosti; pouhé tvrzení nestačí (NSS 6 As 88/2021). Pracovní příkaz musí mít náležitosti dle odst. 5. Riziko: neodůvodněné odmítnutí je přestupkem dle § 34 odst. 1 písm. b) (až 50 000 Kč).
+**5. Řešení.** Osoba doloží zdravotní nezpůsobilost lékařským posudkem (odst. 7), který vystaví určený poskytovatel přednostně a na náklady orgánu — pak plnění oprávněně odmítne. Námitka nezákonnosti (nepříslušnost) obstojí jen při skutečné vadě příslušnosti; pouhé tvrzení nestačí. Pracovní příkaz musí mít náležitosti dle odst. 5. Riziko: neodůvodněné odmítnutí je přestupkem dle § 34 odst. 1 písm. b) (až 50 000 Kč).
 
 **6. Varianty.** (a) Spadá-li osoba do výjimek § 32 (např. věk, péče o dítě do 15 let), pracovní povinnost jí vůbec nelze uložit. (b) Je-li příkaz vydán řádně hejtmanem a osoba je zdravotně způsobilá, odmítnutí je přestupkem.
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Stačí tvrdit, že opatření je nezákonné, a povinnost odpadá." — Neutralizace: dle NSS 6 As 88/2021 subjektivní odmítnutí vyžaduje přesvědčivé odůvodnění; nebylo-li opatření formálně zrušeno, pouhé tvrzení nezákonnosti zpravidla nestačí.
+- *Protiargument:* „Stačí tvrdit, že opatření je nezákonné, a povinnost odpadá." — Neutralizace: subjektivní odmítnutí vyžaduje přesvědčivé odůvodnění; nebylo-li opatření formálně zrušeno, pouhé tvrzení nezákonnosti zpravidla nestačí.
 - *Protiargument:* „Zdravotní nezpůsobilost lze namítnout bez posudku." — Neutralizace: odst. 7 vyžaduje doložení lékařským posudkem určeného poskytovatele; bez něj námitka neobstojí.
 - *Slabé místo:* posouzení „rozporu se zákonem" osobou v terénu je nejisté; nese riziko přestupku, ukáže-li se příkaz jako zákonný.
 
@@ -2733,7 +2732,7 @@ Orgán krizového řízení může požadovat **regresní úhradu** od původce 
 | **Důvod** | Předpoklad oběti pro veřejný zájem | Náprava nezákonnosti |
 | **Charakter** | Sociálně-solidární náhrada | Reparační náhrada |
 
-> **Aplikační praxe COVID-19:** § 36 byl masivně aplikován po pandemii. Vláda specifickou legislativou (zákony č. 13/2021 Sb., č. 95/2021 Sb. — kompenzační bonusy) zavedla paušální kompenzace pro podnikatele postižené krizovými opatřeními. Vedle toho probíhalo (a probíhá) **individuální uplatňování nároků podle § 36** — od vrcholných sporů (provozovatelé hotelů, restaurací, fitness center) až po individuální zaměstnance. NSS a Nejvyšší soud postupně tvarují praxi výkladu „příčinné souvislosti" — viz např. rozsudek NS sp. zn. 30 Cdo 63/2022.
+> **Aplikační praxe COVID-19:** § 36 byl masivně aplikován po pandemii. Vláda specifickou legislativou (zákony č. 13/2021 Sb., č. 95/2021 Sb. — kompenzační bonusy) zavedla paušální kompenzace pro podnikatele postižené krizovými opatřeními. Vedle toho probíhalo (a probíhá) **individuální uplatňování nároků podle § 36** — od vrcholných sporů (provozovatelé hotelů, restaurací, fitness center) až po individuální zaměstnance. NSS a Nejvyšší soud postupně tvarují praxi výkladu „příčinné souvislosti" — viz např. rozsudek NS sp. zn. 30 Cdo 63/2023.
 
 #### Vyloučení škůdce (odst. 6)
 
