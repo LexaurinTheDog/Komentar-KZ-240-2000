@@ -2208,7 +2208,7 @@ Fyzická osoba může plnění povinností odmítnout, pokud:
 
 Klauzule č. 2 je významná — fyzická osoba není povinna **plnit nezákonný příkaz**. To zahrnuje i krizová opatření vydaná **mimo katalog § 6** nebo **nad rámec § 7**, opatření porušující ústavní limity (§ 5), opatření vydaná **nepříslušným orgánem** nebo opatření, která by porušila konkrétní zákonné omezení.
 
-> **Praktický dopad:** Klauzule odst. 4 byla v doktríně i v judikatuře k pandemii (NSS, ÚS) opakovaně řešena ve vztahu k případům jednotlivců, kteří odmítli plnit krizová opatření z důvodu jejich tvrzené nezákonnosti. Lze dovodit, že **subjektivní odmítnutí splnit opatření vyžaduje přesvědčivé odůvodnění** — pouhé tvrzení o nezákonnosti opatření zpravidla nestačí, pokud opatření nebylo formálně zrušeno.
+> **Praktický dopad:** Na klauzuli odst. 4 se v přestupkových řízeních z doby pandemie odvolávali jednotlivci, kteří odmítli plnit krizová opatření pro jejich tvrzenou nezákonnost. Správní soudy dovodily, že **pouhé prohlášení o „aplikaci" § 31 odst. 4 nemá právní význam** — kdo se odmítacího důvodu dovolává, nese břemeno tvrzení i břemeno důkazní (rozsudek Krajského soudu v Ostravě – pobočky v Olomouci ze dne 13. 7. 2023, č. j. 72 A 1/2022-54, body 19 a 44). Nezákonnost samotného krizového opatření posoudí správní soud v řízení o žalobě proti rozhodnutí o přestupku a případně vysloví jeho nepoužitelnost v individuálním případě; absence formálního odůvodnění usnesení vlády sama o sobě nezákonnost rozhodnutí o přestupku nezpůsobuje (rozsudek NSS ze dne 2. 2. 2023, č. j. 4 As 86/2022-54, body 20–25, s odkazem na rozsudek rozšířeného senátu č. j. 9 As 264/2020-51).
 
 #### Pracovní příkaz (odst. 5) — formální náležitosti
 
@@ -2246,7 +2246,7 @@ Pojistka pro osoby zdravotně nezpůsobilé: **lékařský posudek** vystaví po
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Stačí tvrdit, že opatření je nezákonné, a povinnost odpadá." — Neutralizace: subjektivní odmítnutí vyžaduje přesvědčivé odůvodnění; nebylo-li opatření formálně zrušeno, pouhé tvrzení nezákonnosti zpravidla nestačí.
+- *Protiargument:* „Stačí tvrdit, že opatření je nezákonné, a povinnost odpadá." — Neutralizace: kdo se dovolává odst. 4, musí odmítací důvod konkrétně tvrdit a prokázat; pouhé tvrzení nezákonnosti nestačí (KS Ostrava – pobočka Olomouc, č. j. 72 A 1/2022-54).
 - *Protiargument:* „Zdravotní nezpůsobilost lze namítnout bez posudku." — Neutralizace: odst. 7 vyžaduje doložení lékařským posudkem určeného poskytovatele; bez něj námitka neobstojí.
 - *Slabé místo:* posouzení „rozporu se zákonem" osobou v terénu je nejisté; nese riziko přestupku, ukáže-li se příkaz jako zákonný.
 
