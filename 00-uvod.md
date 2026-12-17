@@ -113,7 +113,7 @@ Komentář postupuje **paragraf po paragrafu**, přičemž u každého ustanoven
 1. **Text ustanovení** v aktuálním znění (k 1. červnu 2026).
 2. **Historický kontext** a vývoj ustanovení s vyznačením relevantních novel.
 3. **Systematický výklad** — zařazení ustanovení v rámci zákona a vazba na související předpisy (ÚZB, IZS, HOPKS, obrana ČR).
-4. **Doktrinální výklad** s odkazy na klíčové komentáře (Vaníček/Vondruška, Wolters Kluwer/Beck) a odbornou literaturu.
+4. **Doktrinální výklad** s odkazy na klíčové komentáře (Vaníček/Vodehnal, Wolters Kluwer 2017) a odbornou literaturu.
 5. **Judikaturní rozbor** — relevantní rozhodnutí ÚS, NSS, NS a krajských soudů; důraz na nálezy COVID-19 (Pl.ÚS 8/20, Pl.ÚS 106/20 a další).
 6. **Aplikační praxe** — typické problémy, modelové situace, vzory rozhodnutí, zkušenosti z povodní 1997/2002/2013, krize uprchlické 2015/2022, pandemie COVID-19 a energetické krize 2022.
 7. **Doporučení de lege ferenda** tam, kde výklad naráží na mezery nebo nedostatky platné úpravy.
